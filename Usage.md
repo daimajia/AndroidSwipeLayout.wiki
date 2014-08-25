@@ -1,0 +1,97 @@
+## Usage
+
+### Basic:
+
+![](http://ww1.sinaimg.cn/mw690/610dc034jw1ejp2vlngs4j20dx06dmxb.jpg)
+
+
+#### Show Mode
+
+##### 1. LayDown
+![](http://ww3.sinaimg.cn/mw690/610dc034gw1ejp3kwbe5mg209502bgn5.gif)
+
+##### 2. PullOut 
+![](http://ww3.sinaimg.cn/mw690/610dc034jw1ejp3bsk6tvg209502bjtc.gif)
+
+
+#### Drag edge:
+- LEFT
+- RIGHT
+- TOP
+- BOTTOM
+
+### Step-1
+
+Create a `SwipeLayout`.
+
+There are some rules you should obey, when you are creating `SwipeLayout`.
+
+1. The `SwipeLayout` can only have 2 children.
+2. The 2 children should all be an instance of [`ViewGroup`](http://developer.android.com/reference/android/view/ViewGroup.html), e.g `LinearLayout`, `RelativeLayout`, `GridLayout`.
+3. The first child is the BottomView, the second child is the SurfaceView. 
+4. `SwipeLayout` `layout_height` should be a specific value instead of `match_parent` or `wrap_content`.
+
+for example:
+
+```xml
+<com.daimajia.swipe.SwipeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="80dp">
+    <!-- Bottom View Start-->
+     <LinearLayout
+        android:background="#66ddff00"
+        android:id="@+id/bottom_wrapper"
+        android:layout_width="160dp"
+        android:weightSum="1"
+        android:layout_height="match_parent">
+        <!--What you want to show-->
+    </LinearLayout>
+    <!-- Bottom View End-->
+
+    <!-- Surface View Start -->
+     <LinearLayout
+        android:padding="10dp"
+        android:background="#ffffff"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <!--What you want to show in SurfaceView-->
+    </LinearLayout>
+    <!-- Surface View End -->
+</com.daimajia.swipe.SwipeLayout>
+```
+
+### Step-2
+
+
+Get `SwipeLayout` instance.
+
+```java
+SwipeLayout swipeLayout =  (SwipeLayout)findViewById(R.id.sample1);
+
+//set show mode.
+swipeLayout.setShowMode(SwipeLayout.ShowMode.LayDown);
+
+//set drag edge.
+swipeLayout.setDragEdge(SwipeLayout.DragEdge.Left);
+
+swipeLayout.addSwipeListener(new SwipeLayout.SwipeListener() {
+            @Override
+            public void onClose(SwipeLayout layout) {
+                //when the SurfaceView totally cover the BottomView.
+            }
+
+            @Override
+            public void onUpdate(SwipeLayout layout, int leftOffset, int topOffset) {
+
+            }
+
+            @Override
+            public void onOpen(SwipeLayout layout) {
+
+            }
+
+            @Override
+            public void onHandRelease(SwipeLayout layout, float xvel, float yvel) {
+
+            }
+        });
+```
