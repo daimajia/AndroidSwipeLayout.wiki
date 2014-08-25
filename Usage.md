@@ -81,17 +81,25 @@ swipeLayout.addSwipeListener(new SwipeLayout.SwipeListener() {
 
             @Override
             public void onUpdate(SwipeLayout layout, int leftOffset, int topOffset) {
-
+               //you are swiping.
             }
 
             @Override
             public void onOpen(SwipeLayout layout) {
-
+               //when the BottomView totally show.
             }
 
             @Override
             public void onHandRelease(SwipeLayout layout, float xvel, float yvel) {
-
+               //when user's hand released.
             }
         });
 ```
+
+
+***
+
+
+Well done! You have master the basic usage of `SwipeLayout`, while, there are some advanced usage. 
+
+[Go to advance!](./advanced-usage)
