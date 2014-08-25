@@ -100,6 +100,8 @@ swipeLayout.addSwipeListener(new SwipeLayout.SwipeListener() {
 ***
 
 
-Well done! You have master the basic usage of `SwipeLayout`, while, there are some advanced usage. 
+Well done! You have master the basic usage of `SwipeLayout`, while, if you want to use `SwipeLayout` in `ListView`, `GridView`, or some other class which extends from [`AdapterView`](http://developer.android.com/reference/android/widget/AdapterView.html), you need to learn how to use `SwipeAdapter`.
+
+[Go for `SwipeAdater`!](SwipeAdapter)
 
 [Go to advance!](./advanced-usage)
