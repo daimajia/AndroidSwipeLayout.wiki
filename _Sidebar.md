@@ -3,4 +3,4 @@
 
 ***
 
-##### 3. [Use it in ListView, GridView, etc.](./SwipeAdapter)
+##### 3. [ListView, GridView, etc.](./SwipeAdapter)
