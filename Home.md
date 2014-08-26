@@ -4,9 +4,12 @@
 
 ### Basic
 
-1. [Configuration](./configuration)
+1. [Configuration](configuration)
 2. [How to use](./usage)
 
+### Advanced
+
+[Use it in ListView, GridView, etc.](./SwipeAdapter)
 
 
 
