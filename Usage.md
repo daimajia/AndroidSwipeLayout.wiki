@@ -29,7 +29,6 @@ There are some rules you should obey, when you are creating `SwipeLayout`.
 1. The `SwipeLayout` can only have 2 children.
 2. The 2 children should all be an instance of [`ViewGroup`](http://developer.android.com/reference/android/view/ViewGroup.html), e.g `LinearLayout`, `RelativeLayout`, `GridLayout`.
 3. The first child is the BottomView, the second child is the SurfaceView. 
-4. `SwipeLayout` `layout_height` should be a specific value instead of `match_parent` or `wrap_content`.
 
 for example:
 
