@@ -1,10 +1,10 @@
 ### What?
 
-`SwipeAdater` is a helper class to save your time. It can help you to save and restore `SwipeLayout` status (OPEN | CLOSE) in `ListView`, `GridView` etc.
+`SwipeAdater` is a helper class to save you time. It can help you to save and restore `SwipeLayout` status (OPEN | CLOSE) in `ListView`, `GridView` etc.
 
 ### Why?
 
-As you know that when you want to use `ListView`, `GridView`, you need an [`Adapter`](http://developer.android.com/reference/android/widget/Adapter.html) to provide data for `ListView`, `GridView`. 
+As you know when you want to use `ListView`, `GridView`, you need an [`Adapter`](http://developer.android.com/reference/android/widget/Adapter.html) to provide data for `ListView`, `GridView`. 
 
 While, there is a problem. How to restore the `SwipeLayout` status (OPEN | CLOSE) when user scolling ? For making `SwipeLayout` more convinient, I made `SwipeAdapter`.
 
@@ -23,7 +23,8 @@ public abstract int getSwipeLayoutResourceId(int position);
 //render a new item layout.
 public abstract View generateView(int position, ViewGroup parent);
 
-//fill values to your item layout returned from `generateView`
+/*fill values to your item layout returned from `generateView`.
+  The position param here is passed from the BaseAdapter's 'getView()*/
 public abstract void fillValues(int position, View convertView);
 ```
 
