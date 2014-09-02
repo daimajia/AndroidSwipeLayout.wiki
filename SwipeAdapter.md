@@ -1,6 +1,6 @@
 ### What?
 
-`SwipeAdater` is a helper class to save you time. It can help you to save and restore `SwipeLayout` status (OPEN | CLOSE) in `ListView`, `GridView` etc.
+`SwipeAdater` is a helper class to save your time. It can help you to save and restore `SwipeLayout` status (OPEN | CLOSE) in `ListView`, `GridView` etc.
 
 ### Why?
 
