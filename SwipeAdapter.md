@@ -36,7 +36,7 @@ The `SwipeAdapter` will automatically maintain the `convertView`.  You can check
 
 [R.id.swipe](https://github.com/daimajia/AndroidSwipeLayout/blob/master/demo/src/main/res/layout/grid_item.xml#L5)
 
-> ATTENTION: Never bind listeners or fill values in `generateView`. Just generate the view. Do everything in `fillValues`, beause every item has a chance to fill values in this method!
+> ATTENTION: Never bind listeners or fill values in `generateView`. Just generate the view and do everything else in `fillValues`.
 See issues [#14](https://github.com/daimajia/AndroidSwipeLayout/issues/14) and [#17](https://github.com/daimajia/AndroidSwipeLayout/issues/17)
 
 ```java
