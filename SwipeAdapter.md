@@ -94,7 +94,7 @@ public class GridViewAdapter extends BaseSwipeAdapter {
 
 These three adapters are just like [`ArrayAdapter<T>`](http://developer.android.com/reference/android/widget/ArrayAdapter.html), [`CursorAdapter`](http://developer.android.com/reference/android/widget/CursorAdapter.html), [`SimpleCursorAdapter`](http://developer.android.com/reference/android/widget/SimpleCursorAdapter.html)
 
-All of these 3 classes need to be override one method:
+All of these 3 classes are introduced after v1.1.5, need to be override one method:
 
 ```java
 //return the SwipeLayout resource id in the layout.
