@@ -27,10 +27,10 @@ Create a `SwipeLayout`.
 There are some rules you should obey, when you are creating `SwipeLayout`.
 
 1. The `SwipeLayout` can only have 2 children.
-2. The 2 children should all be an instance of [`ViewGroup`](http://developer.android.com/reference/android/view/ViewGroup.html), e.g `LinearLayout`, `RelativeLayout`, `GridLayout`.
+2. The 2 children should all be an instance of [`ViewGroup`](http://developer.android.com/reference/android/view/ViewGroup.html), e.g. `LinearLayout`, `RelativeLayout`, `GridLayout`.
 3. The first child is the BottomView, the second child is the SurfaceView. 
 
-for example:
+For example:
 
 ```xml
 <com.daimajia.swipe.SwipeLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -99,6 +99,6 @@ swipeLayout.addSwipeListener(new SwipeLayout.SwipeListener() {
 ***
 
 
-Well done! You have master the basic usage of `SwipeLayout`, while, if you want to use `SwipeLayout` in `ListView`, `GridView`, or some other class which extends from [`AdapterView`](http://developer.android.com/reference/android/widget/AdapterView.html), you need to learn how to use `SwipeAdapter`.
+Well done! You have mastered the basic usage of `SwipeLayout`. If you want to use `SwipeLayout` in `ListView`, `GridView`, or some other class which extends from [`AdapterView`](http://developer.android.com/reference/android/widget/AdapterView.html), you should learn how to use `SwipeAdapter`.
 
 [Go for `SwipeAdater`!](SwipeAdapter)
