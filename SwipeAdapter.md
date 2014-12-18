@@ -17,7 +17,7 @@ While, there is a problem. How to restore the `SwipeLayout` status (OPEN | CLOSE
 
 Remember:
 
-- [`BaseSwipeAdapter`](https://github.com/daimajia/AndroidSwipeLayout/blob/master/library/src/main/java/com/daimajia/swipe/BaseSwipeAdapter.java) is extended from [`BaseAdapter`](http://developer.android.com/reference/android/widget/BaseAdapter.html).
+- [`BaseSwipeAdapter`](https://github.com/daimajia/AndroidSwipeLayout/blob/master/library/src/main/java/com/daimajia/swipe/adapters/BaseSwipeAdapter.java) is extended from [`BaseAdapter`](http://developer.android.com/reference/android/widget/BaseAdapter.html).
 
 However, it's a little bit different from `BaseAdapter`. You don't need to override `getView()` method, there are 3 new methods you need to override. 
 
