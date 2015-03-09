@@ -3,7 +3,7 @@
 ### Gradle
 ```groovy
 dependencies {
-        compile "com.daimajia.swipelayout:library:1.0.3@aar"
+        compile "com.daimajia.swipelayout:library:1.1.8@aar"
 }
 ```
 
@@ -12,7 +12,7 @@ dependencies {
 <dependency>
     <groupId>com.daimajia.swipelayout</groupId>
     <artifactId>library</artifactId>
-    <version>1.0.3</version>
+    <version>1.1.8</version>
     <type>apklib</type>
 </dependency>
 ```
@@ -20,7 +20,7 @@ dependencies {
 ### Eclipse
 Download the following jar, and put it into you `libs` folder:
 
-* [AndroidSwipeLayout-1.0.3.jar](https://github.com/daimajia/AndroidSwipeLayout/releases/download/v1.0.0/AndroidSwipeLayout-v1.0.3.jar)
+* [AndroidSwipeLayout-1.1.8.jar](https://github.com/daimajia/AndroidSwipeLayout/releases/download/v1.0.0/AndroidSwipeLayout-v1.0.3.jar)
 
 ***
 
