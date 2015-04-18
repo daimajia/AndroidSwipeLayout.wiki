@@ -70,7 +70,7 @@ SwipeLayout swipeLayout =  (SwipeLayout)findViewById(R.id.sample1);
 swipeLayout.setShowMode(SwipeLayout.ShowMode.LayDown);
 
 //set drag edge.
-swipeLayout.setDragEdge(SwipeLayout.DragEdge.Left);
+swipeLayout.addDrag(SwipeLayout.DragEdge.Left, findViewById(R.id.bottom_wrapper));
 
 swipeLayout.addSwipeListener(new SwipeLayout.SwipeListener() {
             @Override
@@ -84,8 +84,18 @@ swipeLayout.addSwipeListener(new SwipeLayout.SwipeListener() {
             }
 
             @Override
+            public void onStartOpen(SwipeLayout layout) {
+
+            }
+
+            @Override
             public void onOpen(SwipeLayout layout) {
                //when the BottomView totally show.
+            }
+
+            @Override
+            public void onStartClose(SwipeLayout layout) {
+
             }
 
             @Override
