@@ -24,11 +24,10 @@
 
 Create a `SwipeLayout`.
 
-There are some rules you should obey, when you are creating `SwipeLayout`.
+There are some things you should be known, when you are creating `SwipeLayout`.
 
-1. The `SwipeLayout` can only have 2 children.
-2. The 2 children should all be an instance of [`ViewGroup`](http://developer.android.com/reference/android/view/ViewGroup.html), e.g. `LinearLayout`, `RelativeLayout`, `GridLayout`.
-3. The first child is the BottomView, the second child is the SurfaceView. 
+1. The last child is the `SurfaceView`, other children are `BottomViews`. 
+2. You'd better add the 'layout_gravity' attribute to the `BottomView` in your layout file. (usage like [`DrawerLayout`](http://developer.android.com/reference/android/support/v4/widget/DrawerLayout.html)).
 
 For example:
 
@@ -69,7 +68,7 @@ SwipeLayout swipeLayout =  (SwipeLayout)findViewById(R.id.sample1);
 //set show mode.
 swipeLayout.setShowMode(SwipeLayout.ShowMode.LayDown);
 
-//set drag edge.
+//add drag edge.(If the BottomView has 'layout_gravity' attribute, this line is unnecessary)
 swipeLayout.addDrag(SwipeLayout.DragEdge.Left, findViewById(R.id.bottom_wrapper));
 
 swipeLayout.addSwipeListener(new SwipeLayout.SwipeListener() {
