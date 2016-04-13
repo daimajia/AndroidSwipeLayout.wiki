@@ -3,7 +3,7 @@
 ### Gradle
 ```groovy
 dependencies {
-        compile "com.daimajia.swipelayout:library:1.1.8@aar"
+        compile "com.daimajia.swipelayout:library:1.2.0@aar"
 }
 ```
 
@@ -12,7 +12,7 @@ dependencies {
 <dependency>
     <groupId>com.daimajia.swipelayout</groupId>
     <artifactId>library</artifactId>
-    <version>1.1.8</version>
+    <version>1.2.0</version>
     <type>apklib</type>
 </dependency>
 ```
